@@ -8,4 +8,8 @@ In your preferred Java IDE, add the gl3DGE and LWJGL jars as libraries. Under th
 
 gl3DGE and LWJGL are set up!
 
+
+***
+
+
 [Next: Creating a Window](https://github.com/jason-yang31415/gl3DGE/wiki/Creating-a-Window)
