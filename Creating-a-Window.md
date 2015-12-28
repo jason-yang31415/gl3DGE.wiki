@@ -83,3 +83,8 @@ After this line, we do all of the updates and draws. Again, we're not drawing an
 `window.pollEvents()` polls for events and is necessary for everything to function properly.
 
 Now, everything is done. Running this class will display a blank screen that does absolutely nothing!
+
+
+***
+
+[Next: Setting Up the Scene](https://github.com/jason-yang31415/gl3DGE/wiki/Setting-Up-the-Scene)
