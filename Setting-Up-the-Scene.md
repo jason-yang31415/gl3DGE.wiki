@@ -22,4 +22,10 @@ Next, we create a new camera and set it as the camera for the scene by calling `
 
 Now, we create a new light and set it as the light. The constructor for a light has one argument, a Vector3f. A Vector3f is a vector containing 3 floats. In this case, it refers to the coordinates of the light. So, `new Light(new Vector3f(0, 0, 0))` creates a new light at coordinates (0, 0, 0). We set that as the light for the scene with `scene.setLight()`.
 
-We've now created the scene for the game. Although this hasn't actually done anything, it will be important in the future
+We've now created the scene for the game. Although this hasn't actually done anything, it will be important in the future.
+
+
+***
+
+
+[Next: Creating a Game Object](https://github.com/jason-yang31415/gl3DGE/wiki/Creating-a-Game-Object)
