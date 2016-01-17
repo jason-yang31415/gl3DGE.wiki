@@ -76,3 +76,9 @@ Now, we have to draw the object on the screen.
 Here, we've added three lines. `scene.getCamera().update()` first gets the camera that we created in the previous tutorial, then updates it. `mymesh.update(scene)` updates the new mesh we just created with the scene created in the previous tutorial. `mymesh.draw()` draws the mesh.
 
 Running this program now will show the interior of the mesh (most likely), because the camera defaults to (0, 0, 0) and the mesh also is drawn at (0, 0, 0). However, it is easy to move both the camera and the object around, as will be shown in later tutorials.
+
+
+***
+
+
+Next: Texturing
