@@ -19,6 +19,7 @@ also see [/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 In approximate order of completion:
 * Text
 * Audio engine
+* Camera properties (like focal length, etc.)
 * Oriented bounding box collision
 * Node based shader generation
 * Post-processing
