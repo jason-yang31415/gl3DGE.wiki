@@ -1,4 +1,4 @@
-# Setting up the Files
+## Setting up the Files
 Since modern OpenGL basically doesn't use immediate mode for rendering anymore, in order to render objects, it is easiest to load them from a file that stores all of the data for an object. One commonly used example of such a file is called an OBJ file (which is accompanied by a corresponding .mtl file).
 
 To render something, first we have to create an OBJ file and material (.mtl) file. Go to a 3D mesh editor, such as Blender, and create whatever you want to render. Then, export to an OBJ file, making sure to write normals and to triangulate faces, as well as exporting the material file.
@@ -52,7 +52,7 @@ Now, we have to add this to our code. First, we have to specify in which folder 
 
 This tells the game engine where to look for each type of file.
 
-# Loading the Game Object
+## Loading the Game Object
 Remember that section in the previous tutorial where we load all of the game data? Now, we have more game data to load. We have to add the following lines:
 
 		GameObject mymesh;
