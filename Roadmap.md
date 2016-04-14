@@ -1,4 +1,4 @@
-also see [/issues](https://github.com/jason-yang31415/gl3DGE/issues)
+also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 
 # Completed Features
 * OBJ loading
