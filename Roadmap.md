@@ -12,6 +12,7 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 
 # In Progress
 * Particle systems
+* Node based shader generation
 * Normal maps
 * Modular framework design
 
@@ -19,7 +20,7 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 In approximate order of completion:
 * Bitmap text
 * Audio engine
-* Node based shader generation
+* More shader nodes
   * Specularity models (Phong, Blinn-Phong, Cook-Torrance, Beckmann, etc.)
   * Mix
 * Node based post-processing engine
