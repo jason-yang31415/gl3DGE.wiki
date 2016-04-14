@@ -17,10 +17,16 @@ also see [/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 
 # Planned
 In approximate order of completion:
-* Text
+* Bitmap text
 * Audio engine
-* Camera properties (like focal length, etc.)
-* Video
-* Oriented bounding box collision
 * Node based shader generation
-* Post-processing
+  * Specularity models (Phong, Blinn-Phong, Cook-Torrance, Beckmann, etc.)
+  * Mix
+* Node based post-processing engine
+  * Gaussian and fast-Gaussian blur
+  * Depth of field
+  * Saturation, brightness, color enhancement
+* Camera properties (like focal length, etc.)
+* Oriented bounding box collision
+* Video
+* Vector text
