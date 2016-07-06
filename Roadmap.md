@@ -13,6 +13,7 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 # In Progress
 * Particle systems
 * Node based shader generation
+* Node based post-processing engine
 * Normal maps
 * Modular framework design
 
@@ -23,7 +24,7 @@ In approximate order of completion:
 * More shader nodes
   * Specularity models (Phong, Blinn-Phong, Cook-Torrance, Beckmann, etc.)
   * Mix
-* Node based post-processing engine
+* More post-processor nodes
   * Gaussian and fast-Gaussian blur
   * Depth of field
   * Saturation, brightness, color enhancement
