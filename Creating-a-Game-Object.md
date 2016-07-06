@@ -14,7 +14,7 @@ Now, the `src` folder should look something like this:
             -myobj.mtl
             -other .obj's and .mtl's
 
-Something else needed to draw objects in OpenGL is a called a shader. Actually, there are two shaders necessary, a vertex shader and a fragment shader. Writing shaders is complex, so gl3DGE uses a default set of shaders, found under a `shaders` folder. (Alternatively, you can write your own shaders or create a node-based shader, which will be discussed in later tutorials.)
+Something else needed to draw objects in OpenGL is a called a shader. Actually, there are two shaders necessary, a vertex shader and a fragment shader. Writing shaders is complex, so gl3DGE uses a default set of shaders, found under a `shaders` folder.
 
 
 ***
