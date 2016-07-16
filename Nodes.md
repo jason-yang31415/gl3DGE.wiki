@@ -14,6 +14,10 @@ Calculates the diffuse color (Idiff) using the Lambert model.
 
 Calculates the reflection coefficient (R) based on the index of refraction (IOR) of the material and the angle between the eye and the normal, using Schlick's approximation.
 
+### NormalMapConverterSN
+
+Calculates the normal of a vertex given a normal map in object space.
+
 ### PhongSpecularSN
 
 Calculates the specularity factor (Kspec) using the Phong model. The Kspec can then be multiplied by a color to get the specular highlight.
@@ -37,10 +41,6 @@ Calculates the blur radius based on the depth to a pixel and the focus distance.
 ### FastGaussianSN
 
 Blurs a given texture using a separable Gaussian blur in a single direction. Two passes are required for a complete fast Gaussian blur.
-
-### NormalMapConverterSN
-
-Calculates the normal of a vertex given a normal map in object space.
 
 ***
 
