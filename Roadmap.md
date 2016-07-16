@@ -11,7 +11,7 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 * 3D transformations
 * Node based shader generation
   * Framework is pretty much complete
-  * More nodes in progress: for a list of nodes available, see (Nodes)[https://github.com/jason-yang31415/gl3DGE/wiki/Nodes]
+  * More nodes in progress: for a list of nodes available, see [Nodes](https://github.com/jason-yang31415/gl3DGE/wiki/Nodes)
 
 # Available Incomplete Features
 * Particle systems
