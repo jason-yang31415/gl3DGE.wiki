@@ -1,1 +1,72 @@
 This is a (probably incomplete) list of nodes available to use in node based shaders.
+
+## Shader Nodes
+
+### BeckmannSpecularSN
+
+Calculates the specularity factor (Kspec) using the Beckmann model. The Kspec can then be multiplied by a color to get the specular highlight.
+
+### DiffuseSN
+
+Calculates the diffuse color (Idiff) using the Lambert model.
+
+### PhongSpecularSN
+
+Calculates the specularity factor (Kspec) using the Phong model. The Kspec can then be multiplied by a color to get the specular highlight.
+
+***
+
+## Post-Processing Nodes
+
+### BlurSN
+
+Blurs a given texture using an O(N^2) blur. This blur is extremely inefficient and ugly; use the FastGaussianSN instead.
+
+### DepthSN
+
+Reads a depth texture as well as converting a depth into linear form. This node also represents depth as a grayscale color for debugging purposes.
+
+### DepthOfFieldSN
+
+Calculates the blur radius based on the depth to a pixel and the focus distance.
+
+### FastGaussianSN
+
+Blurs a given texture using a separable Gaussian blur in a single direction. Two passes are required for a complete fast Gaussian blur.
+
+### NormalMapConverterSN
+
+Calculates the normal of a vertex given a normal map in object space.
+
+***
+
+## General Nodes
+
+### MathSN
+
+Performs the specified mathematical operation on two values.
+
+### MixSN
+
+Mixes two colors or values based on the specified factor.
+
+### RGBChannelSN
+
+Gets the value of the specified color channel from a color.
+
+### SamplerSN
+
+Gets the color of a texture given a sampler and texture coordinates
+
+***
+
+## Input Output
+
+### InputSN
+
+Contains input values for various geometry properties.
+
+
+### OutputSN
+
+Contains the output node for the final fragment color.
