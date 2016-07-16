@@ -12,13 +12,16 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 * Node based shader generation
   * Framework is pretty much complete
   * More nodes in progress: for a list of nodes available, see [Nodes](https://github.com/jason-yang31415/gl3DGE/wiki/Nodes)
+* Framebuffer Objects
 
 # Available Incomplete Features
 * Particle systems
-* Node based post-processing engine
+* Post-processing nodes
+  * Box blur (bad), fast-Gaussian blur
 * Normal maps
 
 # In Progress (but not available)
+* Node based post-processing engine
 * Modular framework design
 
 # Planned
