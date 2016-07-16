@@ -9,10 +9,12 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 * Per-fragment Phong shading
 * Custom shaders
 * 3D transformations
+* Node based shader generation
+  * Framework is pretty much complete
+  * More nodes in progress: for a list of nodes available, see (Nodes)[https://github.com/jason-yang31415/gl3DGE/wiki/Nodes]
 
 # Available Incomplete Features
 * Particle systems
-* Node based shader generation
 * Node based post-processing engine
 * Normal maps
 
