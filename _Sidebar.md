@@ -15,4 +15,4 @@
 
 **Reference**
 
-[Getting Started](https://github.com/jason-yang31415/gl3DGE/wiki/Nodes)
+[Nodes](https://github.com/jason-yang31415/gl3DGE/wiki/Nodes)
