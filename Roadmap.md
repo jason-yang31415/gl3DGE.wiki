@@ -29,11 +29,8 @@ In approximate order of completion:
 * Bitmap text
 * Audio engine
 * More shader nodes
-  * Specularity models (Phong, Blinn-Phong, Cook-Torrance, Beckmann, etc.)
-  * Mix
+  * Specularity models (Blinn-Phong, Cook-Torrance, etc.)
 * More post-processor nodes
-  * Gaussian and fast-Gaussian blur
-  * Depth of field
   * Saturation, brightness, color enhancement
 * Camera properties (like focal length, etc.)
 * Oriented bounding box collision
