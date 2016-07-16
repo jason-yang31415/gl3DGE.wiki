@@ -10,6 +10,10 @@ Calculates the specularity factor (Kspec) using the Beckmann model. The Kspec ca
 
 Calculates the diffuse color (Idiff) using the Lambert model.
 
+### FresnelSN
+
+Calculates the reflection coefficient (R) based on the index of refraction (IOR) of the material and the angle between the eye and the normal, using Schlick's approximation.
+
 ### PhongSpecularSN
 
 Calculates the specularity factor (Kspec) using the Phong model. The Kspec can then be multiplied by a color to get the specular highlight.
