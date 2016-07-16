@@ -10,11 +10,13 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 * Custom shaders
 * 3D transformations
 
-# In Progress
+# Available Incomplete Features
 * Particle systems
 * Node based shader generation
 * Node based post-processing engine
 * Normal maps
+
+# In Progress (but not available)
 * Modular framework design
 
 # Planned
