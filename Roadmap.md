@@ -26,8 +26,8 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 
 # Planned
 In approximate order of completion:
-* Bitmap text
 * Audio engine
+* TTF text
 * More shader nodes
   * Specularity models (Blinn-Phong, Cook-Torrance, etc.)
 * More post-processor nodes
@@ -35,4 +35,3 @@ In approximate order of completion:
 * Camera properties (like focal length, etc.)
 * Oriented bounding box collision
 * Video
-* Vector text
