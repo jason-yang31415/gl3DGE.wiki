@@ -19,6 +19,7 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 * Post-processing nodes
   * Box blur (bad), fast-Gaussian blur (better)
 * Normal maps
+* Audio engine
 * TTF text
 
 # In Progress (but not available)
@@ -27,7 +28,6 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 
 # Planned
 In approximate order of completion:
-* Audio engine
 * More shader nodes
   * Specularity models (Blinn-Phong, Cook-Torrance, etc.)
 * More post-processor nodes
