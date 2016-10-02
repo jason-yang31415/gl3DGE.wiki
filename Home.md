@@ -6,6 +6,6 @@ For in-development and planned features, see the [Roadmap](https://github.com/ja
 
 ***
 
-![](https://lh6.googleusercontent.com/OcXub87Bu-fqQSkB_08wfh50p5m6JZ3i8_BjQmZ0dYq7vE1FUg6Vou93xLm1h50SjfHsb68AxKjAp_E=w1920-h964-rw)
+![](https://lh6.googleusercontent.com/MFiHSxM6nERo7dFkOUk33LpQ8Qz7IEZXbGdbC__85BemfBBgw0szomookchK6k6YCWKOITwC-9ZpJYE=w1920-h964-rw)
 
 Rendered in engine at 60 fps.
