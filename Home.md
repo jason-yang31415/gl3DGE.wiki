@@ -6,6 +6,6 @@ For in-development and planned features, see the [Roadmap](https://github.com/ja
 
 ***
 
-[![](https://goo.gl/photos/iFzHxAaisft8g4fq7)](hhttps://goo.gl/photos/iFzHxAaisft8g4fq7)
+[![](https://raw.githubusercontent.com/jason-yang31415/gl3DGE/master/screenshots/blue%20marble.png)](https://raw.githubusercontent.com/jason-yang31415/gl3DGE/master/screenshots/blue%20marble.png)
 
 Rendered in engine at 60 fps.
