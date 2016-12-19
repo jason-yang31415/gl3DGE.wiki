@@ -13,6 +13,7 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
   * Framework is pretty much complete
   * More nodes in progress: for a list of nodes available, see [Nodes](https://github.com/jason-yang31415/gl3DGE/wiki/Nodes)
 * Framebuffer Objects
+* Cubemaps
 
 # Available Incomplete Features
 * Particle systems
@@ -32,6 +33,7 @@ In approximate order of completion:
   * Specularity models (Blinn-Phong, Cook-Torrance, etc.)
 * More post-processor nodes
   * Saturation, brightness, color enhancement
+* Reflections
 * Camera properties (like focal length, etc.)
 * Oriented bounding box collision
 * Video
