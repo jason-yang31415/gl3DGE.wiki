@@ -4,7 +4,6 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 * OBJ loading
 * Texture maps
 * Specularity maps
-* Emission maps
 * Smooth shading / EBO
 * Per-fragment Phong shading
 * Custom shaders
@@ -15,7 +14,7 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 * Framebuffer Objects
 * Cubemaps
 
-# Available Incomplete Features
+# Available Features (Incomplete/Requires Refinement)
 * Particle systems
 * Post-processing nodes
   * Box blur (bad), fast-Gaussian blur (better)
@@ -25,6 +24,9 @@ also see [gl3DGE/issues](https://github.com/jason-yang31415/gl3DGE/issues)
 
 # In Progress (but not available)
 * Node based post-processing engine
+* More lighting stuff
+  * Lighting properties done (UBOs implemented)
+  * Multiple lights
 * Modular framework design
 
 # Planned
