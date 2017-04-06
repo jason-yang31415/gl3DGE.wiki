@@ -14,6 +14,10 @@ Calculates the diffuse color (Idiff) using the Lambert model.
 
 Calculates the reflection coefficient (R) based on the index of refraction (IOR) of the material and the angle between the eye and the normal, using Schlick's approximation.
 
+### LightIntensitySN
+
+Calculates the intensity of light based on the inverse square law as well as the power of the light.
+
 ### NormalMapConverterSN
 
 Calculates the normal of a vertex given a normal map in object space.
@@ -54,13 +58,21 @@ Performs the specified mathematical operation on two values.
 
 Mixes two colors or values based on the specified factor.
 
+### NormalizeSN
+
+Normalizes a vector.
+
 ### RGBChannelSN
 
 Gets the value of the specified color channel from a color.
 
 ### SamplerSN
 
-Gets the color of a texture given a sampler and texture coordinates
+Gets the color of a texture given a sampler and texture coordinates.
+
+### SamplerCubeSN
+
+Gets the color of a cubemap given a sampler cube and a vector.
 
 ***
 
