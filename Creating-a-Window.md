@@ -41,12 +41,12 @@ We now have to create a new method called `start()`, containing all of the neces
 			
 			// release window and key callback
 			window.destroyWindow();
-			window.releaseKeyCallback();
+			window.releaseCallbacks();
 		} finally {
 			// terminate glfw
 			glfwTerminate();
 			// release error callback
-			window.releaseCallbacks();
+			window.releaseErrorCallback();
 		}
 	}
 
