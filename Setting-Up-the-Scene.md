@@ -28,4 +28,4 @@ We've now created the scene for the game. Although this hasn't actually done any
 ***
 
 
-[Next: Creating a Game Object](https://github.com/jason-yang31415/gl3DGE/wiki/Creating-a-Game-Object)
+[Next: Creating an Object](https://github.com/jason-yang31415/gl3DGE/wiki/Creating-an-Object)
