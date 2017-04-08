@@ -6,9 +6,10 @@ Note: Much of this article is going to be very similar to the official LWJGL3 st
 
 Create a new class.
 
-In this new class, we need to create a new global variable:
+In this new class, we need to create a couple new global variables:
 
 	Window window;
+	Screen screen;
 
 In the main method, we have to create a new instance of this new class in order to avoid a whole bunch of problems with static and non-static methods. So:
 
@@ -61,16 +62,12 @@ Now, we have to create that `loop()` method.
 
 	public void loop(){
 		GL.createCapabilities();
+		screen = new MainScreen(WIDTH, HEIGHT, w);
 		
 		// initialize game data here (e.g. create camera, lights, game objects, etc.)
 				
 		while(!window.shouldClose()){
-			glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
-			
-			// do game stuff here (e.g. updates, draw, etc.)
-			
-			window.swapBuffers();
-			window.pollEvents();
+			screen.loop();
 		}
 	}
 
@@ -80,13 +77,42 @@ After this line is where all of the game data, like cameras and lighting, should
 
 Next, we have a while loop, which runs while `window.shouldClose()` returns false. Basically, `window.shouldClose()` returns whether or not the window should be closed, like if the X button at the corner of the window has been clicked. 
 
-Inside the while loop, we first need to clear the screen with `glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)`. This just clears the screen. Because we're just showing a blank screen right now, this doesn't actually do that much, but it will be important later (when we actually draw stuff).
+Now, we create a new `Screen`. Of course, this will give an error, but that's because we haven't created the `MainScreen` class in a second. A Screen is basically a setup in the program. For our basic program, we will only have one screen, but in a complex game, there would be a game screen, a menu screen, a settings screen, etc.
 
-After this line, we do all of the updates and draws. Again, we're not drawing anything right now. Moving on.
+Calling `screen.loop` calls the loop function in the screen, which will handle all of the drawing stuff.
 
-`window.swapBuffers()` displays everything that is drawn onto the screen. Everything is drawn onto one buffer, the back buffer. In order for it to be shown on the screen, it has to be moved to the front buffer.
+Now to create the `MainScreen`. First, of course we must create a new class.
 
-`window.pollEvents()` polls for events and is necessary for everything to function properly.
+	public class MainScreen extends Screen {
+		
+	}
+
+`MainScreen` must inherit `Screen` in order for the program to work. Now, we must fill in the required methods.
+
+The constructor:
+
+	public MainScreen(int WIDTH, int HEIGHT, Window window) {
+		super(WIDTH, HEIGHT, window);
+	}
+
+Required methods:
+
+	@Override
+	public void init(){
+		// set up the scene
+	}
+
+	@Override
+	public void loop() {
+		super.loop();
+
+		// draw things
+
+		window.swapBuffers();
+		window.pollEvents();
+	}
+
+The `init()` method will be where we initialize all of our scene data, from lights to the camera to the actual 3D objects. In loop, which we called from the main class earlier, things will be drawn onscreen. `window.swapBuffers()` functions to actually display the things rendered onto the screen, while `window.pollEvents()` is important for input handling (more in a later tutorial).
 
 Now, everything is done. Running this class will display a blank screen that does absolutely nothing!
 
