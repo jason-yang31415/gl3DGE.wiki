@@ -10,6 +10,8 @@ In this new class, we need to create a couple new global variables:
 
 	Window window;
 	Screen screen;
+	
+	int WIDTH, HEIGHT;
 
 In the main method, we have to create a new instance of this new class in order to avoid a whole bunch of problems with static and non-static methods. So:
 
@@ -21,8 +23,8 @@ We now have to create a new method called `start()`, containing all of the neces
 
 	public void start(){
 		try {
-			int WIDTH = 960;
-			int HEIGHT = 540;
+			WIDTH = 960;
+			HEIGHT = 540;
 			window = new Window(WIDTH, HEIGHT, "My New Game", true, 3, 2);
 			window.setErrorCallback(GLFWErrorCallback.createPrint(System.err));
 			window.setKeyCallback(new GLFWKeyCallback(){
