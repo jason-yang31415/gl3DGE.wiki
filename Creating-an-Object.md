@@ -6,17 +6,23 @@ Note: This is a WIP
 ***
 
 
-In this article, we will create a square to display on-screen. While we're setting up the scene (i.e. in `init`):
+In this article, we will create a square to display on-screen.
 
-    Material mat = new Material();
-    mat.setDiffuse(new Vector3f(1, 1, 1));
-    Mesh mesh = MeshFactory.createSquare(mat);
+First, create a global variable for the object we're creating.
+
+	GameObject square;
+
+Now, where we're setting up the scene (i.e. in `init`):
+
+	Material mat = new Material();
+	mat.setDiffuse(new Vector3f(1, 1, 1));
+	Mesh mesh = MeshFactory.createSquare(mat);
 
 Here, we create a new `Material` with a diffuse color of white, and create a square mesh with this material. 
 
-    NodeBasedShader nbs = new NodeBasedShader();
-    nbs.addInput(ShaderNodeValue.INPUT_POSITION, nbs.getInputNode().getOutPosition());
-    nbs.addInput(ShaderNodeValue.INPUT_COLOR, nbs.getInputNode().getOutColor());
+	NodeBasedShader nbs = new NodeBasedShader();
+	nbs.addInput(ShaderNodeValue.INPUT_POSITION, nbs.getInputNode().getOutPosition());
+	nbs.addInput(ShaderNodeValue.INPUT_COLOR, nbs.getInputNode().getOutColor());
 
 Now, we create a `NodeBasedShader`, which writes GLSL for you so you don't have to. We then tell the NBS that we will be using the vertex position (of course), which is supplied by the mesh we created earlier, as well as the vertex color, which is supplied by the material we passed into the mesh.
 
