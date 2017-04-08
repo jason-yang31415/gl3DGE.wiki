@@ -1,22 +1,21 @@
 First, to set up the scene, we obviously have to create a new scene.
 
-Remember that section of the `loop()` method where we initialize the game data? 
+Remember that `init()` method  in `MainScreen` where we initialize the game data? 
 
-Somewhere in the `loop()` method, before the while loop, we have to initialize game data, including the scene. We're now adding stuff there.
+First, create a global scene variable in `MainScreen`.
 
-	public void loop(){
-		GL.createCapabilities();
-		
+	Scene scene;
+
+We're now going to initialize the scene here.
+
+	@Override
+	public void init(){
 		scene = new Scene();
 		scene.setCamera(new Camera());
 		scene.addLight(new Light(new Vector3f(0, 0, 0)));
-		
-		while(!window.shouldClose()){
-			// ... other stuff from previous tutorial ...
-		}
 	}
 
-So here we've added three new lines of code. `scene = new Scene()` creates a new scene. It may be helpful in the future to set `scene` as a global variable in this class.
+So here we've added three new lines of code. `scene = new Scene()` creates a new scene.
 
 Next, we create a new camera and set it as the camera for the scene by calling `scene.setCamera(new Camera())`. It's pretty self explanatory.
 
