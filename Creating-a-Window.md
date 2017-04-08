@@ -64,7 +64,7 @@ Now, we have to create that `loop()` method.
 
 	public void loop(){
 		GL.createCapabilities();
-		screen = new MainScreen(WIDTH, HEIGHT, w);
+		screen = new MainScreen(WIDTH, HEIGHT, window);
 		
 		// initialize game data here (e.g. create camera, lights, game objects, etc.)
 				
