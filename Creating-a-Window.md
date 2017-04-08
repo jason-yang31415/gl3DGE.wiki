@@ -1,3 +1,5 @@
+Note: Much of this article is going to be very similar to the official LWJGL3 start guide, which you can find here:[https://www.lwjgl.org/guide](https://www.lwjgl.org/guide)
+
 Create a new class.
 
 In this new class, we need to create a new global variable:
