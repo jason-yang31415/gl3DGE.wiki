@@ -4,7 +4,7 @@ Note: The DefaultGameObjectShader class will no longer be supported, in favor of
 ***
 
 
-In this article, we will create a square to display on-screen.
+In this article, we will create a square to display on-screen. While we're setting up the scene (i.e. before the loop):
 
     Material mat = new Material();
     mat.setDiffuse(new Vector3f(1, 1, 1));
