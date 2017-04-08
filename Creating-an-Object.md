@@ -1,4 +1,4 @@
-Note: The DefaultGameObjectShader class will no longer be supported, in favor of NodeBasedShader, as described in this article. The original (hopefully still applicable article on using the default GameObject shader can be found here: [Archive: Creating a Game Object](https://github.com/jason-yang31415/gl3DGE/wiki/Archive:-Creating-a-Game-Object).
+Note: The DefaultGameObjectShader class will no longer be supported, in favor of NodeBasedShader, as described in this article. The original (hopefully still applicable) article on using the default GameObject shader can be found here: [Archive: Creating a Game Object](https://github.com/jason-yang31415/gl3DGE/wiki/Archive:-Creating-a-Game-Object).
 
 Note: This is a WIP
 
