@@ -23,7 +23,7 @@ We now have to create a new method called `start()`, containing all of the neces
 			int WIDTH = 960;
 			int HEIGHT = 540;
 			window = new Window(WIDTH, HEIGHT, "My New Game", true, 3, 2);
-			window.setErrorCallback(Callbacks.errorCallbackPrint(System.err));
+			window.setErrorCallback(GLFWErrorCallback.createPrint(System.err));
 			window.setKeyCallback(new GLFWKeyCallback(){
 
 				@Override
@@ -43,7 +43,7 @@ We now have to create a new method called `start()`, containing all of the neces
 			// terminate glfw
 			glfwTerminate();
 			// release error callback
-			window.releaseErrorCallback();
+			window.releaseCallbacks();
 		}
 	}
 
