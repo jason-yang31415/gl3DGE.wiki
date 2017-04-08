@@ -6,7 +6,7 @@ Note: This is a WIP
 ***
 
 
-In this article, we will create a square to display on-screen. While we're setting up the scene (i.e. before the loop):
+In this article, we will create a square to display on-screen. While we're setting up the scene (i.e. in `init`):
 
     Material mat = new Material();
     mat.setDiffuse(new Vector3f(1, 1, 1));
