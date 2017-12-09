@@ -50,7 +50,7 @@ Anyway, we load the `mesh` and the `nbs` into the `vdo`, which is the first time
 	Matrix4f projection = Matrix4f.perspective(90, 16/9f, 0.01f, 10);
 	nbs.setMVP(new Matrix4f(), new Matrix4f(), projection);
 
-We must also set the model, view, and project (this one especially) of the new square. The projection matrix contains the information necessary to "project" the square from 3D space into 2D screen space. Here, we're using a perspective projection, which is what you'll most likely need for a first person game, for example. The square is now ready to be drawn.
+We must also set the model, view, and projection matrices (this one especially) of the new square. The projection matrix contains the information necessary to "project" the square from 3D space into 2D screen space. Here, we're using a perspective projection, which is what you'll most likely need for a first person game, for example. The square is now ready to be drawn.
 
 One thing though...the mesh will initialize centered on the coordinates (0, 0, 0). The camera we created will also initialize on these coordinates. Because they are in the same location, nothing will show up on screen if we just draw it like this. So:
 
